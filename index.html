@@ -4,19 +4,91 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>মিম্বো গ্লোবাল লিমিটেড</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Noto Sans Bengali", "Hind Siliguri", sans-serif;
+      background: #f6f7f4;
+      color: #1f2937;
+    }
+    header {
+      background: linear-gradient(135deg, #065f46, #10b981);
+      color: white;
+      text-align: center;
+      padding: 56px 20px;
+    }
+    header h1 { font-size: 42px; margin-bottom: 10px; }
+    header p { font-size: 18px; opacity: 0.95; }
+    .address { margin-top: 8px; font-size: 15px; }
+    main { max-width: 1000px; margin: 0 auto; padding: 36px 20px 48px; }
+    h2 { text-align: center; font-size: 30px; margin-bottom: 24px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px 20px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    .card .icon { font-size: 44px; margin-bottom: 12px; }
+    .card h3 { font-size: 22px; margin-bottom: 8px; }
+    .card p { color: #6b7280; }
+    .order { text-align: center; margin-top: 36px; }
+    .whatsapp {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: bold;
+      padding: 15px 30px;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(37,211,102,0.35);
+    }
+    footer {
+      text-align: center;
+      padding: 22px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
-  <h1>মিম্বো গ্লোবাল লিমিটেড</h1>
-  <p>পুরুষ, মহিলা ও বাচ্চাদের কাপড়ের অনলাইন দোকান</p>
-  <p>ঠিকানা: সেক্টর ৭, উত্তরা, ঢাকা</p>
+  <header>
+    <h1>মিম্বো গ্লোবাল লিমিটেড</h1>
+    <p>পুরুষ, মহিলা ও বাচ্চাদের কাপড়ের অনলাইন দোকান</p>
+    <p class="address">ঠিকানা: সেক্টর ৭, উত্তরা, ঢাকা</p>
+  </header>
 
-  <h2>আমাদের কালেকশন</h2>
-  <ul>
-    <li>পুরুষদের কাপড়</li>
-    <li>মহিলাদের কাপড়</li>
-    <li>বাচ্চাদের কাপড়</li>
-  </ul>
+  <main>
+    <h2>আমাদের কালেকশন</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">👔</div>
+        <h3>পুরুষদের কাপড়</h3>
+        <p>শার্ট, প্যান্ট, পাঞ্জাবি ও আরও অনেক কিছু</p>
+      </div>
+      <div class="card">
+        <div class="icon">👗</div>
+        <h3>মহিলাদের কাপড়</h3>
+        <p>শাড়ি, থ্রি-পিস, বোরকা ও আরও অনেক কিছু</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧒</div>
+        <h3>বাচ্চাদের কাপড়</h3>
+        <p>সব বয়সী বাচ্চাদের জন্য আরামদায়ক পোশাক</p>
+      </div>
+    </div>
 
-  <a href="https://wa.me/8801620362659">WhatsApp-এ অর্ডার করুন</a>
+    <div class="order">
+      <a class="whatsapp" href="https://wa.me/8801620362659">WhatsApp-এ অর্ডার করুন</a>
+    </div>
+  </main>
+
+  <footer>© মিম্বো গ্লোবাল লিমিটেড, উত্তরা, ঢাকা</footer>
 </body>
 </html>
