@@ -34,13 +34,24 @@
     display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
     gap:20px; max-width:1150px; margin:0 auto;
   }
-  .card {
-    background:#14120c; border:1px solid #2a2415; border-radius:18px; padding:30px;
-  }
+  .card { background:#14120c; border:1px solid #2a2415; border-radius:18px; padding:30px; }
   .card .num { color:#c9a227; font-weight:800; letter-spacing:2px; }
+  .badge {
+    display:inline-block; border:1px solid #c9a227; color:#c9a227;
+    font-size:11px; font-weight:700; letter-spacing:1px;
+    padding:4px 10px; border-radius:999px; margin-left:10px; vertical-align:middle;
+  }
   .card h3 { font-family:"Playfair Display", serif; font-size:24px; margin:12px 0 10px; }
   .card p { color:#cfc7b4; line-height:1.6; margin-bottom:20px; }
   .card a { color:#c9a227; font-weight:700; text-decoration:none; }
+  .founder { text-align:center; }
+  .founder img {
+    width:190px; height:190px; object-fit:cover; border-radius:50%;
+    border:3px solid #c9a227; margin-bottom:22px;
+  }
+  .founder h3 { font-family:"Playfair Display", serif; font-size:34px; }
+  .founder .title { color:#c9a227; letter-spacing:2px; font-weight:700; margin:8px 0 18px; }
+  .founder p { color:#cfc7b4; max-width:680px; margin:0 auto; line-height:1.8; }
   .about { text-align:center; max-width:760px; margin:0 auto; color:#cfc7b4; line-height:1.8; }
   footer { text-align:center; padding:34px 20px; border-top:1px solid #2a2415; color:#9a917c; }
 </style>
@@ -50,6 +61,7 @@
     <div class="logo">MIMBO <span>GLOBAL</span></div>
     <div>
       <a href="#sectors">Sectors</a>
+      <a href="#founder">Founder</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </div>
@@ -63,47 +75,47 @@
   </header>
 
   <section id="sectors">
-    <h2>Our Business Sectors</h2>
-    <p class="sub">Choose a sector and work with us.</p>
+    <h2>Upcoming Sectors</h2>
+    <p class="sub">Partners invited — choose a sector and build with us from the beginning.</p>
     <div class="grid">
       <div class="card">
-        <div class="num">01</div>
+        <div class="num">01<span class="badge">COMING SOON</span></div>
         <h3>Hajj &amp; Umrah Services</h3>
         <p>Trusted Hajj and Umrah packages with care, guidance and complete support for pilgrims.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Hajj%20and%20Umrah%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="num">02</div>
+        <div class="num">02<span class="badge">COMING SOON</span></div>
         <h3>Interior Design</h3>
         <p>Elegant interior solutions for homes, offices and commercial spaces.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Interior%20Design%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="num">03</div>
+        <div class="num">03<span class="badge">COMING SOON</span></div>
         <h3>International Dropshipping</h3>
         <p>Global e-commerce and dropshipping connecting quality products with customers worldwide.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20International%20Dropshipping%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="num">04</div>
+        <div class="num">04<span class="badge">COMING SOON</span></div>
         <h3>Gold Brokerage — Dubai</h3>
         <p>We connect trusted African gold sellers with buyers in Dubai, acting as a reliable broker between both sides.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Gold%20Brokerage%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="num">05</div>
+        <div class="num">05<span class="badge">COMING SOON</span></div>
         <h3>Jute Business</h3>
         <p>Premium Bangladeshi jute and jute products for local and international markets.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Jute%20Business%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="num">06</div>
+        <div class="num">06<span class="badge">COMING SOON</span></div>
         <h3>Fresh Vegetable Export</h3>
         <p>Fresh Bangladeshi vegetables, carefully sourced and exported to international buyers.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Fresh%20Vegetable%20Export%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="num">07</div>
+        <div class="num">07<span class="badge">COMING SOON</span></div>
         <h3>Online Clothing</h3>
         <p>Quality clothing for men, women and children, delivered through our online store.</p>
         <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Online%20Clothing%20sector">Work With Us →</a>
@@ -111,9 +123,18 @@
     </div>
   </section>
 
+  <section id="founder" class="founder">
+    <h2>Meet the Founder</h2>
+    <p class="sub">The vision behind Mimbo Global Limited.</p>
+    <img src="Screenshot%202026-09-02%20171545.png" alt="Mahabubul Hasan">
+    <h3>Mahabubul Hasan</h3>
+    <div class="title">CEO &amp; CHAIRMAN</div>
+    <p>Mahabubul Hasan founded Mimbo Global Limited with a vision to build a trusted multi-sector company connecting Bangladesh with global markets — through honesty, partnership and long-term relationships.</p>
+  </section>
+
   <section id="about">
     <h2>About Us</h2>
-    <p class="about">Mimbo Global Limited is a multi-sector business company based in Sector 7, Uttara, Dhaka, Bangladesh. We work across travel services, design, e-commerce, commodities and exports — building long-term partnerships based on trust.</p>
+    <p class="about">Mimbo Global Limited is a multi-sector business company based in Sector 7, Uttara, Dhaka, Bangladesh. We are preparing to work across travel services, design, e-commerce, commodities and exports — building long-term partnerships based on trust.</p>
   </section>
 
   <footer id="contact">
