@@ -15,14 +15,12 @@
   .logo { font-family:"Playfair Display", serif; font-size:26px; letter-spacing:2px; }
   .logo span { color:#c9a227; }
   nav a { color:#f5f0e6; text-decoration:none; margin-left:22px; font-size:15px; }
-  .hero { text-align:center; padding:90px 20px 70px; }
-  .hero small { color:#c9a227; letter-spacing:4px; font-weight:600; }
-  .hero h1 {
-    font-family:"Playfair Display", serif; font-size:56px; line-height:1.15;
-    margin:18px auto; max-width:800px;
-  }
-  .hero h1 span { color:#c9a227; }
-  .hero p { color:#cfc7b4; font-size:18px; max-width:640px; margin:0 auto 30px; }
+  .hero {
+  text-align:center; padding:110px 20px 90px;
+  background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.82)), url("hero.jpg");
+  background-size:cover; background-position:center;
+}
+.hero-logo { width:150px; border-radius:50%; margin-bottom:20px; }
   .btn {
     display:inline-block; background:#c9a227; color:#0a0a0a; font-weight:800;
     padding:15px 32px; border-radius:999px; text-decoration:none;
@@ -67,7 +65,7 @@
     </div>
   </nav>
 
-  <header class="hero">
+  <header class="hero"><img class="hero-logo" src="logo.png" alt="Mimbo Global Limited">
     <small>MIMBO GLOBAL LIMITED</small>
     <h1>Building Global Business, <span>With Trust</span></h1>
     <p>From Dhaka to Dubai and beyond — we connect people, products and opportunities across borders.</p>
