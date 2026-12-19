@@ -1,94 +1,124 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>মিম্বো গ্লোবাল লিমিটেড</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: "Noto Sans Bengali", "Hind Siliguri", sans-serif;
-      background: #f6f7f4;
-      color: #1f2937;
-    }
-    header {
-      background: linear-gradient(135deg, #065f46, #10b981);
-      color: white;
-      text-align: center;
-      padding: 56px 20px;
-    }
-    header h1 { font-size: 42px; margin-bottom: 10px; }
-    header p { font-size: 18px; opacity: 0.95; }
-    .address { margin-top: 8px; font-size: 15px; }
-    main { max-width: 1000px; margin: 0 auto; padding: 36px 20px 48px; }
-    h2 { text-align: center; font-size: 30px; margin-bottom: 24px; }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: white;
-      border-radius: 16px;
-      padding: 32px 20px;
-      text-align: center;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-    }
-    .card .icon { font-size: 44px; margin-bottom: 12px; }
-    .card h3 { font-size: 22px; margin-bottom: 8px; }
-    .card p { color: #6b7280; }
-    .order { text-align: center; margin-top: 36px; }
-    .whatsapp {
-      display: inline-block;
-      background: #25d366;
-      color: white;
-      text-decoration: none;
-      font-size: 19px;
-      font-weight: bold;
-      padding: 15px 30px;
-      border-radius: 999px;
-      box-shadow: 0 8px 20px rgba(37,211,102,0.35);
-    }
-    footer {
-      text-align: center;
-      padding: 22px;
-      color: #6b7280;
-      font-size: 14px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mimbo Global Limited</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:Inter, sans-serif; background:#0a0a0a; color:#f5f0e6; }
+  nav {
+    display:flex; justify-content:space-between; align-items:center;
+    padding:22px 6%; border-bottom:1px solid #2a2415;
+  }
+  .logo { font-family:"Playfair Display", serif; font-size:26px; letter-spacing:2px; }
+  .logo span { color:#c9a227; }
+  nav a { color:#f5f0e6; text-decoration:none; margin-left:22px; font-size:15px; }
+  .hero { text-align:center; padding:90px 20px 70px; }
+  .hero small { color:#c9a227; letter-spacing:4px; font-weight:600; }
+  .hero h1 {
+    font-family:"Playfair Display", serif; font-size:56px; line-height:1.15;
+    margin:18px auto; max-width:800px;
+  }
+  .hero h1 span { color:#c9a227; }
+  .hero p { color:#cfc7b4; font-size:18px; max-width:640px; margin:0 auto 30px; }
+  .btn {
+    display:inline-block; background:#c9a227; color:#0a0a0a; font-weight:800;
+    padding:15px 32px; border-radius:999px; text-decoration:none;
+  }
+  section { padding:60px 6%; }
+  h2 { font-family:"Playfair Display", serif; font-size:38px; text-align:center; margin-bottom:10px; }
+  .sub { text-align:center; color:#cfc7b4; margin-bottom:36px; }
+  .grid {
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px; max-width:1150px; margin:0 auto;
+  }
+  .card {
+    background:#14120c; border:1px solid #2a2415; border-radius:18px; padding:30px;
+  }
+  .card .num { color:#c9a227; font-weight:800; letter-spacing:2px; }
+  .card h3 { font-family:"Playfair Display", serif; font-size:24px; margin:12px 0 10px; }
+  .card p { color:#cfc7b4; line-height:1.6; margin-bottom:20px; }
+  .card a { color:#c9a227; font-weight:700; text-decoration:none; }
+  .about { text-align:center; max-width:760px; margin:0 auto; color:#cfc7b4; line-height:1.8; }
+  footer { text-align:center; padding:34px 20px; border-top:1px solid #2a2415; color:#9a917c; }
+</style>
 </head>
 <body>
-  <header>
-    <h1>মিম্বো গ্লোবাল লিমিটেড</h1>
-    <p>পুরুষ, মহিলা ও বাচ্চাদের কাপড়ের অনলাইন দোকান</p>
-    <p class="address">ঠিকানা: সেক্টর ৭, উত্তরা, ঢাকা</p>
+  <nav>
+    <div class="logo">MIMBO <span>GLOBAL</span></div>
+    <div>
+      <a href="#sectors">Sectors</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <small>MIMBO GLOBAL LIMITED</small>
+    <h1>Building Global Business, <span>With Trust</span></h1>
+    <p>From Dhaka to Dubai and beyond — we connect people, products and opportunities across borders.</p>
+    <a class="btn" href="#sectors">Explore Our Sectors</a>
   </header>
 
-  <main>
-    <h2>আমাদের কালেকশন</h2>
-    <div class="cards">
+  <section id="sectors">
+    <h2>Our Business Sectors</h2>
+    <p class="sub">Choose a sector and work with us.</p>
+    <div class="grid">
       <div class="card">
-        <div class="icon">👔</div>
-        <h3>পুরুষদের কাপড়</h3>
-        <p>শার্ট, প্যান্ট, পাঞ্জাবি ও আরও অনেক কিছু</p>
+        <div class="num">01</div>
+        <h3>Hajj &amp; Umrah Services</h3>
+        <p>Trusted Hajj and Umrah packages with care, guidance and complete support for pilgrims.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Hajj%20and%20Umrah%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="icon">👗</div>
-        <h3>মহিলাদের কাপড়</h3>
-        <p>শাড়ি, থ্রি-পিস, বোরকা ও আরও অনেক কিছু</p>
+        <div class="num">02</div>
+        <h3>Interior Design</h3>
+        <p>Elegant interior solutions for homes, offices and commercial spaces.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Interior%20Design%20sector">Work With Us →</a>
       </div>
       <div class="card">
-        <div class="icon">🧒</div>
-        <h3>বাচ্চাদের কাপড়</h3>
-        <p>সব বয়সী বাচ্চাদের জন্য আরামদায়ক পোশাক</p>
+        <div class="num">03</div>
+        <h3>International Dropshipping</h3>
+        <p>Global e-commerce and dropshipping connecting quality products with customers worldwide.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20International%20Dropshipping%20sector">Work With Us →</a>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <h3>Gold Brokerage — Dubai</h3>
+        <p>We connect trusted African gold sellers with buyers in Dubai, acting as a reliable broker between both sides.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Gold%20Brokerage%20sector">Work With Us →</a>
+      </div>
+      <div class="card">
+        <div class="num">05</div>
+        <h3>Jute Business</h3>
+        <p>Premium Bangladeshi jute and jute products for local and international markets.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Jute%20Business%20sector">Work With Us →</a>
+      </div>
+      <div class="card">
+        <div class="num">06</div>
+        <h3>Fresh Vegetable Export</h3>
+        <p>Fresh Bangladeshi vegetables, carefully sourced and exported to international buyers.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Fresh%20Vegetable%20Export%20sector">Work With Us →</a>
+      </div>
+      <div class="card">
+        <div class="num">07</div>
+        <h3>Online Clothing</h3>
+        <p>Quality clothing for men, women and children, delivered through our online store.</p>
+        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Online%20Clothing%20sector">Work With Us →</a>
       </div>
     </div>
+  </section>
 
-    <div class="order">
-      <a class="whatsapp" href="https://wa.me/8801620362659">WhatsApp-এ অর্ডার করুন</a>
-    </div>
-  </main>
+  <section id="about">
+    <h2>About Us</h2>
+    <p class="about">Mimbo Global Limited is a multi-sector business company based in Sector 7, Uttara, Dhaka, Bangladesh. We work across travel services, design, e-commerce, commodities and exports — building long-term partnerships based on trust.</p>
+  </section>
 
-  <footer>© মিম্বো গ্লোবাল লিমিটেড, উত্তরা, ঢাকা</footer>
+  <footer id="contact">
+    <p>Mimbo Global Limited · Sector 7, Uttara, Dhaka, Bangladesh</p>
+    <p>WhatsApp: +880 1620-362659</p>
+  </footer>
 </body>
 </html>
