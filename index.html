@@ -4,140 +4,155 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mimbo Global Limited</title>
+<link rel="icon" href="logo.png.jpeg">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:Inter, sans-serif; background:#0a0a0a; color:#f5f0e6; }
+  body { font-family:'Inter',sans-serif; background:#0a0a0a; color:#f5f0e6; }
+  a { text-decoration:none; }
   nav {
     display:flex; justify-content:space-between; align-items:center;
-    padding:22px 6%; border-bottom:1px solid #2a2415;
+    padding:16px 6%; background:rgba(10,10,10,0.95);
+    border-bottom:1px solid #2a2416; position:sticky; top:0; z-index:10;
   }
-  .logo { font-family:"Playfair Display", serif; font-size:26px; letter-spacing:2px; }
-  .logo span { color:#c9a227; }
-  nav a { color:#f5f0e6; text-decoration:none; margin-left:22px; font-size:15px; }
+  .brand { display:flex; align-items:center; gap:12px; }
+  .brand img { width:46px; height:46px; border-radius:50%; object-fit:cover; }
+  .brand span { font-family:'Playfair Display',serif; font-size:22px; font-weight:800; letter-spacing:1px; }
+  .brand b { color:#d4af37; }
+  nav .links a { color:#f5f0e6; margin-left:26px; font-size:15px; font-weight:600; }
+  nav .links a:hover { color:#d4af37; }
   .hero {
-  text-align:center; padding:110px 20px 90px;
-  background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.82)), url("hero.jpg");
-  background-size:cover; background-position:center;
-}
-.hero-logo { width:150px; border-radius:50%; margin-bottom:20px; }
-  .btn {
-    display:inline-block; background:#c9a227; color:#0a0a0a; font-weight:800;
-    padding:15px 32px; border-radius:999px; text-decoration:none;
+    text-align:center; padding:90px 20px 100px;
+    background:linear-gradient(rgba(0,0,0,0.68), rgba(0,0,0,0.85)), url("hero.jpg.jpeg");
+    background-size:cover; background-position:center;
   }
-  section { padding:60px 6%; }
-  h2 { font-family:"Playfair Display", serif; font-size:38px; text-align:center; margin-bottom:10px; }
-  .sub { text-align:center; color:#cfc7b4; margin-bottom:36px; }
-  .grid {
-    display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:20px; max-width:1150px; margin:0 auto;
+  .hero-logo { width:170px; height:170px; border-radius:50%; object-fit:cover; margin-bottom:24px; border:2px solid #d4af37; }
+  .hero .small { color:#d4af37; letter-spacing:4px; font-size:13px; font-weight:800; }
+  .hero h1 { font-family:'Playfair Display',serif; font-size:54px; line-height:1.15; margin:16px 0; }
+  .hero h1 span { color:#d4af37; }
+  .hero p { max-width:640px; margin:0 auto 30px; color:#ddd6c4; font-size:17px; line-height:1.6; }
+  .btn { display:inline-block; background:#d4af37; color:#111; font-weight:800; padding:14px 34px; border-radius:40px; }
+  section { padding:80px 6%; }
+  section h2 { font-family:'Playfair Display',serif; font-size:40px; text-align:center; }
+  .sub { text-align:center; color:#bdb49c; margin:12px 0 44px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:22px; max-width:1200px; margin:0 auto; }
+  .card { background:#14120c; border:1px solid #2a2416; border-radius:16px; padding:28px; }
+  .card:hover { border-color:#d4af37; }
+  .num { color:#d4af37; font-weight:800; margin-right:10px; }
+  .badge { color:#d4af37; border:1px solid #d4af37; border-radius:20px; font-size:10px; font-weight:800; letter-spacing:1px; padding:3px 10px; }
+  .card h3 { font-family:'Playfair Display',serif; font-size:23px; margin:16px 0 10px; }
+  .card p { color:#c9c0a8; line-height:1.6; font-size:15px; margin-bottom:18px; }
+  .card a { color:#d4af37; font-weight:800; font-size:14px; }
+  .founder { text-align:center; background:#0f0e0a; }
+  .founder img { width:200px; height:200px; border-radius:50%; object-fit:cover; border:3px solid #d4af37; margin:10px 0 22px; }
+  .founder h3 { font-family:'Playfair Display',serif; font-size:32px; }
+  .founder .title { color:#d4af37; letter-spacing:3px; font-weight:800; font-size:13px; margin:8px 0 18px; }
+  .founder p { max-width:680px; margin:0 auto; color:#c9c0a8; line-height:1.7; }
+  .about p { max-width:760px; margin:0 auto; text-align:center; color:#c9c0a8; line-height:1.8; }
+  footer { text-align:center; padding:60px 20px; border-top:1px solid #2a2416; background:#080808; }
+  footer img { width:90px; height:90px; border-radius:50%; object-fit:cover; margin-bottom:16px; }
+  footer p { color:#bdb49c; line-height:1.8; }
+  footer a { color:#d4af37; font-weight:800; }
+  @media (max-width:700px) {
+    nav .links { display:none; }
+    .hero h1 { font-size:36px; }
+    section h2 { font-size:30px; }
   }
-  .card { background:#14120c; border:1px solid #2a2415; border-radius:18px; padding:30px; }
-  .card .num { color:#c9a227; font-weight:800; letter-spacing:2px; }
-  .badge {
-    display:inline-block; border:1px solid #c9a227; color:#c9a227;
-    font-size:11px; font-weight:700; letter-spacing:1px;
-    padding:4px 10px; border-radius:999px; margin-left:10px; vertical-align:middle;
-  }
-  .card h3 { font-family:"Playfair Display", serif; font-size:24px; margin:12px 0 10px; }
-  .card p { color:#cfc7b4; line-height:1.6; margin-bottom:20px; }
-  .card a { color:#c9a227; font-weight:700; text-decoration:none; }
-  .founder { text-align:center; }
-  .founder img {
-    width:190px; height:190px; object-fit:cover; border-radius:50%;
-    border:3px solid #c9a227; margin-bottom:22px;
-  }
-  .founder h3 { font-family:"Playfair Display", serif; font-size:34px; }
-  .founder .title { color:#c9a227; letter-spacing:2px; font-weight:700; margin:8px 0 18px; }
-  .founder p { color:#cfc7b4; max-width:680px; margin:0 auto; line-height:1.8; }
-  .about { text-align:center; max-width:760px; margin:0 auto; color:#cfc7b4; line-height:1.8; }
-  footer { text-align:center; padding:34px 20px; border-top:1px solid #2a2415; color:#9a917c; }
 </style>
 </head>
 <body>
-  <nav>
-    <div class="logo">MIMBO <span>GLOBAL</span></div>
-    <div>
-      <a href="#sectors">Sectors</a>
-      <a href="#founder">Founder</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+
+<nav>
+  <div class="brand">
+    <img src="logo.png.jpeg" alt="Mimbo Global Limited">
+    <span>MIMBO <b>GLOBAL</b></span>
+  </div>
+  <div class="links">
+    <a href="#sectors">Sectors</a>
+    <a href="#founder">Founder</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <img class="hero-logo" src="logo.png.jpeg" alt="Mimbo Global Limited">
+  <div class="small">MIMBO GLOBAL LIMITED</div>
+  <h1>Building Global Business,<br><span>With Trust</span></h1>
+  <p>From Dhaka to Dubai and beyond — we connect people, products and opportunities across borders.</p>
+  <a class="btn" href="#sectors">Explore Our Sectors</a>
+</header>
+
+<section id="sectors">
+  <h2>Upcoming Sectors</h2>
+  <p class="sub">Partners invited — choose a sector and build with us from the beginning.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="num">01</span><span class="badge">COMING SOON</span>
+      <h3>Hajj &amp; Umrah Services</h3>
+      <p>Trusted Hajj and Umrah packages with care, guidance and complete support for pilgrims.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20Hajj%20%26%20Umrah%20Services" target="_blank">Work With Us →</a>
     </div>
-  </nav>
-
-  <header class="hero"><img class="hero-logo" src="logo.png" alt="Mimbo Global Limited">
-    <small>MIMBO GLOBAL LIMITED</small>
-    <h1>Building Global Business, <span>With Trust</span></h1>
-    <p>From Dhaka to Dubai and beyond — we connect people, products and opportunities across borders.</p>
-    <a class="btn" href="#sectors">Explore Our Sectors</a>
-  </header>
-
-  <section id="sectors">
-    <h2>Upcoming Sectors</h2>
-    <p class="sub">Partners invited — choose a sector and build with us from the beginning.</p>
-    <div class="grid">
-      <div class="card">
-        <div class="num">01<span class="badge">COMING SOON</span></div>
-        <h3>Hajj &amp; Umrah Services</h3>
-        <p>Trusted Hajj and Umrah packages with care, guidance and complete support for pilgrims.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Hajj%20and%20Umrah%20sector">Work With Us →</a>
-      </div>
-      <div class="card">
-        <div class="num">02<span class="badge">COMING SOON</span></div>
-        <h3>Interior Design</h3>
-        <p>Elegant interior solutions for homes, offices and commercial spaces.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Interior%20Design%20sector">Work With Us →</a>
-      </div>
-      <div class="card">
-        <div class="num">03<span class="badge">COMING SOON</span></div>
-        <h3>International Dropshipping</h3>
-        <p>Global e-commerce and dropshipping connecting quality products with customers worldwide.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20International%20Dropshipping%20sector">Work With Us →</a>
-      </div>
-      <div class="card">
-        <div class="num">04<span class="badge">COMING SOON</span></div>
-        <h3>Gold Brokerage — Dubai</h3>
-        <p>We connect trusted African gold sellers with buyers in Dubai, acting as a reliable broker between both sides.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Gold%20Brokerage%20sector">Work With Us →</a>
-      </div>
-      <div class="card">
-        <div class="num">05<span class="badge">COMING SOON</span></div>
-        <h3>Jute Business</h3>
-        <p>Premium Bangladeshi jute and jute products for local and international markets.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Jute%20Business%20sector">Work With Us →</a>
-      </div>
-      <div class="card">
-        <div class="num">06<span class="badge">COMING SOON</span></div>
-        <h3>Fresh Vegetable Export</h3>
-        <p>Fresh Bangladeshi vegetables, carefully sourced and exported to international buyers.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Fresh%20Vegetable%20Export%20sector">Work With Us →</a>
-      </div>
-      <div class="card">
-        <div class="num">07<span class="badge">COMING SOON</span></div>
-        <h3>Online Clothing</h3>
-        <p>Quality clothing for men, women and children, delivered through our online store.</p>
-        <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20Limited%20in%20the%20Online%20Clothing%20sector">Work With Us →</a>
-      </div>
+    <div class="card">
+      <span class="num">02</span><span class="badge">COMING SOON</span>
+      <h3>Interior Design</h3>
+      <p>Elegant interior solutions for homes, offices and commercial spaces.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20Interior%20Design" target="_blank">Work With Us →</a>
     </div>
-  </section>
+    <div class="card">
+      <span class="num">03</span><span class="badge">COMING SOON</span>
+      <h3>International Dropshipping</h3>
+      <p>Global e-commerce and dropshipping connecting quality products with customers worldwide.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20International%20Dropshipping" target="_blank">Work With Us →</a>
+    </div>
+    <div class="card">
+      <span class="num">04</span><span class="badge">COMING SOON</span>
+      <h3>Gold Brokerage — Dubai</h3>
+      <p>We connect trusted African gold sellers with buyers in Dubai, acting as a reliable broker between both sides.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20Gold%20Brokerage" target="_blank">Work With Us →</a>
+    </div>
+    <div class="card">
+      <span class="num">05</span><span class="badge">COMING SOON</span>
+      <h3>Jute Business</h3>
+      <p>Premium Bangladeshi jute and jute products for local and international markets.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20Jute%20Business" target="_blank">Work With Us →</a>
+    </div>
+    <div class="card">
+      <span class="num">06</span><span class="badge">COMING SOON</span>
+      <h3>Fresh Vegetable Export</h3>
+      <p>Fresh Bangladeshi vegetables, carefully sourced and exported to international buyers.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20Fresh%20Vegetable%20Export" target="_blank">Work With Us →</a>
+    </div>
+    <div class="card">
+      <span class="num">07</span><span class="badge">COMING SOON</span>
+      <h3>Online Clothing</h3>
+      <p>Quality clothing for men, women and children, delivered through our online store.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20work%20with%20Mimbo%20Global%20in%20Online%20Clothing" target="_blank">Work With Us →</a>
+    </div>
+  </div>
+</section>
 
-  <section id="founder" class="founder">
-    <h2>Meet the Founder</h2>
-    <p class="sub">The vision behind Mimbo Global Limited.</p>
-    <img src="Screenshot%202026-09-02%20171545.png" alt="Mahabubul Hasan">
-    <h3>Mahabubul Hasan</h3>
-    <div class="title">CEO &amp; CHAIRMAN</div>
-    <p>Mahabubul Hasan founded Mimbo Global Limited with a vision to build a trusted multi-sector company connecting Bangladesh with global markets — through honesty, partnership and long-term relationships.</p>
-  </section>
+<section id="founder" class="founder">
+  <h2>Meet the Founder</h2>
+  <p class="sub">The vision behind Mimbo Global Limited.</p>
+  <img src="Screenshot%202026-09-02%20171546.png" alt="Mahabubul Hasan">
+  <h3>Mahabubul Hasan</h3>
+  <div class="title">CEO &amp; CHAIRMAN</div>
+  <p>Mahabubul Hasan founded Mimbo Global Limited with a vision to build a trusted multi-sector company connecting Bangladesh with global markets — through honesty, partnership and long-term relationships.</p>
+</section>
 
-  <section id="about">
-    <h2>About Us</h2>
-    <p class="about">Mimbo Global Limited is a multi-sector business company based in Sector 7, Uttara, Dhaka, Bangladesh. We are preparing to work across travel services, design, e-commerce, commodities and exports — building long-term partnerships based on trust.</p>
-  </section>
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p class="sub"></p>
+  <p>Mimbo Global Limited is a multi-sector business company based in Sector 7, Uttara, Dhaka, Bangladesh. We are preparing to work across travel services, design, e-commerce, commodities and exports — building long-term partnerships based on trust.</p>
+</section>
 
-  <footer id="contact">
-    <p>Mimbo Global Limited · Sector 7, Uttara, Dhaka, Bangladesh</p>
-    <p>WhatsApp: +880 1620-362659</p>
-  </footer>
+<footer id="contact">
+  <img src="logo.png.jpeg" alt="Mimbo Global Limited">
+  <p><b>MIMBO GLOBAL LIMITED</b><br>
+  Sector 7, Uttara, Dhaka, Bangladesh<br>
+  WhatsApp: <a href="https://wa.me/8801620362659" target="_blank">01620-362659</a></p>
+</footer>
+
 </body>
 </html>
