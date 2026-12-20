@@ -312,7 +312,9 @@ function placeOrder(e){e.preventDefault();
  a=document.getElementById('oAddr').value;
  if(p.indexOf('Notebook')>-1 && parseInt(q)<50){alert('খাতার সর্বনিম্ন অর্ডার ৫০ পিস। পরিমাণ ৫০ বা তার বেশি দিন।');return;}
  var msg='নতুন অর্ডার — Mimbo Global Limited\nপণ্য: '+p+'\nপরিমাণ: '+q+'\nনাম: '+n+'\nমোবাইল: '+ph+'\nঠিকানা: '+a;
- window.open('https://wa.me/8801620362659?text='+encodeURIComponent(msg),'_blank');}
+ 
+fetch('https://xbgjqczednovlgbhihdf.supabase.co/rest/v1/orders',{method:'POST',keepalive:true,headers:{'apikey':'sb_publishable_6M8EfnAnxx0ZjZX6ypglpw_a-y2Yqxm','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({product:p,quantity:parseInt(q),customer_name:n,phone:ph,address:a})}).catch(function(){});
+window.open('https://wa.me/8801620362659?text='+encodeURIComponent(msg),'_blank');}
 </script>
 </body>
 </html>
