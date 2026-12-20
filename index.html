@@ -60,6 +60,11 @@ footer a{color:#d4af37;font-weight:800}
 #chatInput{flex:1;background:#0d0c09;color:#fff;border:none;padding:14px;outline:none}
 #chatForm button{background:#d4af37;color:#111;border:none;padding:0 20px;font-weight:800;cursor:pointer}
 @media(max-width:700px){.hero h1{font-size:34px}section h2{font-size:29px}}
+.orderForm{max-width:560px;margin:auto;background:#111;border:1px solid #2a2416;border-radius:20px;padding:28px}
+.orderForm input,.orderForm select,.orderForm textarea{width:100%;padding:13px;margin:7px 0;border-radius:10px;border:1px solid #3a3220;background:#0a0a0a;color:#f5efe0;font-size:16px}
+.orderForm button{width:100%;padding:15px;border:0;border-radius:12px;background:#25D366;color:#fff;font-weight:900;font-size:17px;cursor:pointer;margin-top:10px}
+.follow{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.follow a{padding:15px 26px;border-radius:14px;font-weight:900;color:#fff;text-decoration:none}
 </style>
 </head>
 <body>
@@ -98,3 +103,212 @@ footer a{color:#d4af37;font-weight:800}
       <span class="badge live" id="p1badge">MIMBO CHINESE PRODUCTS</span>
       <h3 id="p1name">Precision Screwdriver Set</h3>
       <p id="p1desc">Multi-bit screwdriver set for mobile, laptop and electronics repair.</p>
+      <p id="p1price"><b style="color:#d4af37;font-size:20px">৳650</b> &nbsp;|&nbsp; With cost: ৳700</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20order%20the%20Precision%20Screwdriver%20Set" target="_blank"><span class="orderTxt">Order on WhatsApp →</span></a>
+    </div>
+    <div class="card">
+      <img src="WhatsApp%20Image%202026-12-20%20at%2010.37.06%20PM.jpeg" alt="Mimbo Notebook" style="width:100%;border-radius:12px;margin-bottom:14px" onerror="this.style.display='none'">
+      <span class="badge live" id="p2badge">MIMBO GLOBAL PAPER MILL</span>
+      <h3 id="p2name">MSS Notebook — Small Steps Every Day</h3>
+      <p id="p2desc">Quality notebook from Mimbo Global Paper Mill. Price and pages: ask on WhatsApp.</p>
+      <a href="https://wa.me/8801620362659?text=I%20want%20to%20order%20the%20Mimbo%20Notebook" target="_blank"><span class="orderTxt">Order on WhatsApp →</span></a>
+    </div>
+  </div>
+</section>
+
+
+<section id="order">
+  <h2>🛒 অর্ডার করুন / Order Now</h2>
+  <p class="sub">ফর্মটা পূরণ করে বাটনে চাপ দিলেই অর্ডার সরাসরি আমাদের WhatsApp-এ (01620-362659) চলে আসবে।</p>
+  <form class="orderForm" onsubmit="placeOrder(event)">
+    <select id="oProduct" required>
+      <option value="Precision Screwdriver Set — ৳700 (খরচসহ)">Precision Screwdriver Set — ৳700 (খরচসহ)</option>
+      <option value="MSS Notebook 72 pages — ৳30">MSS Notebook 72 পৃষ্ঠা — ৳30</option>
+      <option value="MSS Notebook 120 pages — ৳47">MSS Notebook 120 পৃষ্ঠা — ৳47</option>
+      <option value="MSS Notebook 200 pages — ৳95">MSS Notebook 200 পৃষ্ঠা — ৳95</option>
+      <option value="Other / অন্য পণ্য">অন্য পণ্য / Other</option>
+    </select>
+    <input id="oQty" type="number" min="1" value="1" placeholder="পরিমাণ / Quantity" required>
+    <input id="oName" placeholder="আপনার নাম / Your name" required>
+    <input id="oPhone" placeholder="মোবাইল নম্বর / Mobile number" required>
+    <textarea id="oAddr" placeholder="ঠিকানা / Address" required></textarea>
+    <button type="submit">✅ WhatsApp-এ অর্ডার পাঠান</button>
+  </form>
+</section>
+
+<section id="follow">
+  <h2>আমাদের পেজ ও চ্যানেল</h2>
+  <p class="sub">ভিতরে ঢুকে আমাদের কাজ দেখুন, ফলো করুন।</p>
+  <div class="follow">
+    <a style="background:#1877F2" target="_blank" href="https://www.facebook.com/share/1NaZQNA4Aq/">📘 Facebook Page</a>
+    <a style="background:#1877F2" target="_blank" href="https://www.facebook.com/share/1H1gBcqgxb/">🕌 Mimbo Islamic Media</a>
+    <a style="background:#FF0000" target="_blank" href="https://youtube.com/@gojolbymahabubul">▶️ YouTube — গজল চ্যানেল</a>
+    <a style="background:#25D366" target="_blank" href="https://wa.me/8801620362659">💬 WhatsApp: 01620-362659</a>
+  </div>
+</section>
+
+<section class="founder">
+  <h2 id="founderTitle">Meet the Founder</h2>
+  <p class="sub" id="founderSub">The vision behind Mimbo Global Limited.</p>
+  <img src="WhatsApp%20Image%202026-12-20%20at%2010.37.07%20PM.jpeg" alt="Mahabubul Hasan" onerror="this.onerror=null;this.src='Screenshot%202026-09-02%20171546.png'">
+  <h3>Mahabubul Hasan</h3>
+  <div class="title" id="founderRole">CEO &amp; CHAIRMAN</div>
+  <p id="founderText">Mahabubul Hasan founded Mimbo Global Limited with a vision to build a trusted multi-sector company connecting Bangladesh with global markets — through honesty, partnership and long-term relationships.</p>
+</section>
+
+<section class="about">
+  <h2 id="aboutTitle">About Us</h2>
+  <p id="aboutText">Mimbo Global Limited is a multi-sector business company based in Sector 7, Uttara, Dhaka, Bangladesh. Our open sectors are Mimbo Global Paper Mill, Mimbo Chinese Products and Mimbo Global Media.</p>
+</section>
+
+<footer>
+  <img src="logo.png.jpeg" alt="Mimbo Global Limited">
+  <p><b>MIMBO GLOBAL LIMITED</b><br>Sector 7, Uttara, Dhaka, Bangladesh<br>
+  WhatsApp: <a href="https://wa.me/8801620362659" target="_blank">01620-362659</a><br>
+  <a href="https://www.facebook.com/share/1NaZQNA4Aq/" target="_blank">Facebook</a> |
+  <a href="https://youtube.com/@gojolbymahabubul" target="_blank">YouTube</a></p>
+</footer>
+
+<button id="chatBtn" onclick="toggleChat()">💬 <span id="chatBtnText">Chat with us</span></button>
+<div id="chatBox">
+  <div id="chatHead"><div>Mimbo Assistant</div><span onclick="toggleChat()">✕</span></div>
+  <div id="chatMsgs"></div>
+  <div class="quick" id="quick"></div>
+  <form id="chatForm" onsubmit="sendMsg(event)">
+    <input id="chatInput" autocomplete="off" placeholder="Ask about Mimbo Global...">
+    <button type="submit" id="sendBtn">Send</button>
+  </form>
+</div>
+
+<script>
+var WA = "https://wa.me/8801620362659";
+/* ============================================================
+   নতুন সেক্টর যোগ করার সহজ নিয়ম (পরে শুধু এটুকুই করতে হবে):
+   নিচের sectors তালিকায় একটা লাইন কপি করে নতুন লাইন বসাও,
+   নাম আর বর্ণনা বদলে দাও। live:true = খোলা, live:false = Coming Soon.
+   আর কিছু বদলাতে হবে না — কার্ড নিজে নিজে তৈরি হয়ে যাবে।
+   ============================================================ */
+var sectors = [
+ {icon:"📄",img:"WhatsApp%20Image%202026-12-20%20at%2010.33.04%20PM%20%282%29.jpeg",live:true,fb:"",t:{en:"Mimbo Global Paper Mill",bn:"মিম্বো গ্লোবাল পেপার মিল",ar:"مصنع ميمبو جلوبال للورق",tr:"Mimbo Global Kağıt Fabrikası",ur:"ممبو گلوبل پیپر مل"},d:{en:"Our running paper business — quality paper products for local and international buyers.",bn:"আমাদের চালু পেপার ব্যবসা — দেশি ও আন্তর্জাতিক ক্রেতাদের জন্য মানসম্মত কাগজের পণ্য।",ar:"أعمالنا الجارية في الورق — منتجات ورقية عالية الجودة للمشترين المحليين والدوليين.",tr:"Devam eden kağıt işimiz — yerel ve uluslararası alıcılar için kaliteli kağıt ürünleri.",ur:"ہمارا جاری کاغذ کا کاروبار — مقامی اور بین الاقوامی خریداروں کے لیے معیاری کاغذی مصنوعات۔"}},
+ {icon:"🌐",img:"WhatsApp%20Image%202026-12-20%20at%2010.33.04%20PM.jpeg",live:true,fb:"",t:{en:"Mimbo Chinese Products",bn:"মিম্বো চাইনিজ পণ্য",ar:"منتجات ميمبو الصينية",tr:"Mimbo Çin Ürünleri",ur:"ممبو چینی مصنوعات"},d:{en:"Global e-commerce, including selected Chinese products that we sell, connecting quality products with customers worldwide.",bn:"গ্লোবাল ই-কমার্স — আমাদের বিক্রি করা বাছাই করা চাইনিজ পণ্যসহ, বিশ্বজুড়ে ক্রেতাদের কাছে মানসম্মত পণ্য পৌঁছে দিই।",ar:"تجارة إلكترونية عالمية تشمل منتجات صينية مختارة نبيعها، تصل المنتجات الجيدة بالعملاء حول العالم.",tr:"Sattığımız seçili Çin ürünleri dahil küresel e-ticaret; kaliteli ürünleri dünya çapında müşterilerle buluşturuyoruz.",ur:"عالمی ای کامرس، بشمول منتخب چینی مصنوعات جو ہم فروخت کرتے ہیں، دنیا بھر کے صارفین تک معیاری مصنوعات۔"}},
+ {icon:"🎙️",img:"WhatsApp%20Image%202026-12-20%20at%2010.33.04%20PM%20%281%29.jpeg",live:true,fb:"https://www.facebook.com/share/1H1gBcqgxb/",yt:"https://youtube.com/@gojolbymahabubul",t:{en:"Mimbo Global Media",bn:"মিম্বো গ্লোবাল মিডিয়া",ar:"ميمبو جلوبال ميديا",tr:"Mimbo Global Medya",ur:"ممبو گلوبل میڈیا"},d:{en:"Our active media wing, including Mimbo Islamic Media — Islamic content, videos and beneficial knowledge.",bn:"আমাদের চালু মিডিয়া বিভাগ, Mimbo Islamic Mediaসহ — ইসলামিক কনটেন্ট, ভিডিও ও উপকারী জ্ঞান।",ar:"جناحنا الإعلامي النشط، بما فيه ميمبو الإسلامية ميديا — محتوى إسلامي وفيديوهات ومعرفة نافعة.",tr:"Mimbo İslami Medya dahil aktif medya kolumuz — İslami içerik, videolar ve faydalı bilgi.",ur:"ہمارا فعال میڈیا شعبہ، بشمول ممبو اسلامک میڈیا — اسلامی مواد، ویڈیوز اور مفید علم۔"}},
+];
+var T = {
+ en:{heroTitle:"Building Global Business,<br><span>With Trust</span>",heroText:"From Dhaka to the world — we connect people, products and opportunities across borders.",explore:"Explore Our Sectors",sectorsTitle:"Our Sectors",sectorsSub:"Our three open sectors — more will be added later.",coming:"COMING SOON",active:"NOW OPEN",work:"Work With Us →",fb:"Facebook Page →",yt:"YouTube →",founderTitle:"Meet the Founder",founderSub:"The vision behind Mimbo Global Limited.",founderText:"Mahabubul Hasan founded Mimbo Global Limited with a vision to build a trusted multi-sector company connecting Bangladesh with global markets — through honesty, partnership and long-term relationships.",aboutTitle:"About Us",aboutText:"Mimbo Global Limited is based in Sector 7, Uttara, Dhaka, Bangladesh. Our open sectors are Mimbo Global Paper Mill, Mimbo Chinese Products and Mimbo Global Media — building long-term partnerships based on trust.",chatBtn:"Chat with us",send:"Send",ph:"Ask about Mimbo Global...",hello:"Assalamu alaikum! Welcome to Mimbo Global Limited. Ask me about our sectors, contact, location or partnership.",q:["What sectors do you have?","How can I contact you?","Where are you located?","Who is the founder?"]},
+ bn:{heroTitle:"বিশ্বব্যাপী ব্যবসা গড়ি,<br><span>বিশ্বাসের সঙ্গে</span>",heroText:"ঢাকা থেকে দুবাই ও তারও বাইরে — আমরা মানুষ, পণ্য ও সুযোগকে সীমানার ওপারে যুক্ত করি।",explore:"আমাদের সেক্টর দেখুন",sectorsTitle:"আমাদের সেক্টর",sectorsSub:"পার্টনার আমন্ত্রিত — একটি সেক্টর বেছে শুরু থেকে আমাদের সঙ্গে গড়ুন।",coming:"শীঘ্রই আসছে",active:"এখন খোলা",work:"আমাদের সঙ্গে কাজ করুন →",fb:"Facebook পেজ →",yt:"YouTube →",founderTitle:"প্রতিষ্ঠাতা",founderSub:"Mimbo Global Limited-এর পেছনের স্বপ্ন।",founderText:"মাহবুবুল হাসান Mimbo Global Limited প্রতিষ্ঠা করেছেন বাংলাদেশকে বিশ্ববাজারের সঙ্গে যুক্ত করার স্বপ্ন নিয়ে — সততা, অংশীদারিত্ব ও দীর্ঘমেয়াদি সম্পর্কের মাধ্যমে।",aboutTitle:"আমাদের সম্পর্কে",aboutText:"Mimbo Global Limited ঢাকার উত্তরা সেক্টর ৭-এ অবস্থিত। আমাদের খোলা সেক্টর: Mimbo Global Paper Mill, Mimbo Chinese Products আর Mimbo Global Media — বিশ্বাসের ভিত্তিতে দীর্ঘমেয়াদি অংশীদারিত্ব গড়ে।",chatBtn:"চ্যাট করুন",send:"পাঠান",ph:"Mimbo Global সম্পর্কে জিজ্ঞেস করুন...",hello:"আসসালামু আলাইকুম! Mimbo Global Limited-এ স্বাগতম। আমাদের সেক্টর, যোগাযোগ, ঠিকানা বা পার্টনারশিপ সম্পর্কে জিজ্ঞেস করুন।",q:["কী কী সেক্টর আছে?","যোগাযোগ করবো কীভাবে?","ঠিকানা কোথায়?","প্রতিষ্ঠাতা কে?"]},
+ ar:{heroTitle:"نبني أعمالاً عالمية،<br><span>بثقة</span>",heroText:"من دكا إلى دبي وما بعدها — نربط الناس والمنتجات والفرص عبر الحدود.",explore:"استكشف قطاعاتنا",sectorsTitle:"قطاعاتنا",sectorsSub:"الشركاء مدعوون — اختر قطاعاً وابن معنا من البداية.",coming:"قريباً",active:"مفتوح الآن",work:"اعمل معنا ←",fb:"صفحة فيسبوك ←",yt:"يوتيوب ←",founderTitle:"تعرف على المؤسس",founderSub:"الرؤية خلف ميمبو جلوبال ليمتد.",founderText:"أسس محبوب الحسن شركة ميمبو جلوبال ليمتد برؤية لبناء شركة متعددة القطاعات موثوقة تربط بنغلاديش بالأسواق العالمية — بالصدق والشراكة والعلاقات طويلة الأمد.",aboutTitle:"من نحن",aboutText:"ميمبو جلوبال ليمتد مقرها القطاع ٧، أوتارا، دكا، بنغلاديش. قطاعاتنا المفتوحة: مصنع ميمبو للورق، منتجات ميمبو الصينية، وميمبو جلوبال ميديا.",chatBtn:"تحدث معنا",send:"إرسال",ph:"اسأل عن ميمبو جلوبال...",hello:"السلام عليكم! مرحبا بكم في ميمبو جلوبال ليمتد. اسألني عن قطاعاتنا أو التواصل أو الموقع أو الشراكة.",q:["ما هي قطاعاتكم؟","كيف أتواصل معكم؟","أين موقعكم؟","من هو المؤسس؟"]},
+ tr:{heroTitle:"Küresel İş İnşa Ediyoruz,<br><span>Güvenle</span>",heroText:"Dakka şehrinden Dubai şehrine ve ötesine — insanları, ürünleri ve fırsatları sınırların ötesinde buluşturuyoruz.",explore:"Sektörlerimizi Keşfedin",sectorsTitle:"Sektörlerimiz",sectorsSub:"Ortaklar davetlidir — bir sektör seçin ve baştan bizimle inşa edin.",coming:"YAKINDA",active:"ŞİMDİ AÇIK",work:"Bizimle Çalışın →",fb:"Facebook Sayfası →",yt:"YouTube →",founderTitle:"Kurucuyla Tanışın",founderSub:"Mimbo Global Limited şirketinin ardındaki vizyon.",founderText:"Mahabubul Hasan, Bangladeş ülkesini küresel pazarlarla buluşturan güvenilir, çok sektörlü bir şirket kurma vizyonuyla Mimbo Global Limited şirketini kurdu — dürüstlük, ortaklık ve uzun vadeli ilişkilerle.",aboutTitle:"Hakkımızda",aboutText:"Mimbo Global Limited, Bangladeş Dakka Uttara Sector 7 merkezlidir. Açık sektörlerimiz: Mimbo Global Kağıt Fabrikası, Mimbo Çin Ürünleri ve Mimbo Global Medya.",chatBtn:"Bizimle sohbet edin",send:"Gönder",ph:"Mimbo Global hakkında sorun...",hello:"Selamünaleyküm! Mimbo Global Limited şirketine hoş geldiniz. Sektörlerimiz, iletişim, konum veya ortaklık hakkında sorun.",q:["Hangi sektörleriniz var?","Size nasıl ulaşabilirim?","Neredesiniz?","Kurucu kim?"]},
+ ur:{heroTitle:"عالمی کاروبار بناتے ہیں،<br><span>اعتماد کے ساتھ</span>",heroText:"ڈھاکہ سے دبئی اور اس سے آگے — ہم لوگوں، مصنوعات اور مواقع کو سرحدوں کے پار جوڑتے ہیں۔",explore:"ہمارے شعبے دیکھیں",sectorsTitle:"ہمارے شعبے",sectorsSub:"شراکت دار مدعو ہیں — ایک شعبہ منتخب کریں اور شروع سے ہمارے ساتھ بنائیں۔",coming:"جلد آ رہا ہے",active:"اب کھلا ہے",work:"ہمارے ساتھ کام کریں ←",fb:"فیس بک پیج ←",yt:"یوٹیوب ←",founderTitle:"بانی سے ملیں",founderSub:"ممبو گلوبل لمیٹڈ کے پیچھے کا وژن۔",founderText:"محبوب الحسن نے ممبو گلوبل لمیٹڈ کی بنیاد اس وژن کے ساتھ رکھی کہ بنگلہ دیش کو عالمی منڈیوں سے جوڑنے والی قابل اعتماد کثیر شعبہ کمپنی بنائی جائے — ایمانداری، شراکت داری اور طویل مدتی تعلقات کے ذریعے۔",aboutTitle:"ہمارے بارے میں",aboutText:"ممبو گلوبل لمیٹڈ سیکٹر 7، اترا، ڈھاکہ، بنگلہ دیش میں واقع ہے۔ ہمارے کھلے شعبے: ممبو گلوبل پیپر مل، ممبو چینی مصنوعات اور ممبو گلوبل میڈیا۔",chatBtn:"ہم سے چیٹ کریں",send:"بھیجیں",ph:"ممبو گلوبل کے بارے میں پوچھیں...",hello:"السلام علیکم! ممبو گلوبل لمیٹڈ میں خوش آمدید۔ ہمارے شعبوں، رابطے، مقام یا شراکت داری کے بارے میں پوچھیں۔",q:["آپ کے شعبے کون سے ہیں؟","رابطہ کیسے کروں؟","آپ کہاں واقع ہیں؟","بانی کون ہے؟"]}
+};
+var A = {
+ en:{sectors:"We have 3 open sectors: Mimbo Global Paper Mill, Mimbo Chinese Products and Mimbo Global Media. More sectors will be added later.",contact:"WhatsApp us: 01620-362659 — " + WA,location:"Sector 7, Uttara, Dhaka, Bangladesh.",founder:"Mahabubul Hasan, CEO & Chairman.",partner:"Partners are welcome in every sector. WhatsApp 01620-362659 and tell us your sector.",media:"Mimbo Global Media is open, including Mimbo Islamic Media on Facebook and Gojol by Mahabubul on YouTube.",paper:"Mimbo Global Paper Mill is open and running. For paper products, WhatsApp 01620-362659.",price:"For prices, please WhatsApp us: 01620-362659.",hello:"Wa alaikum assalam! How can I help?",thanks:"You are welcome!",fallback:"Please ask about sectors, contact, location or partnership — or WhatsApp 01620-362659."},
+ bn:{sectors:"আমাদের ৩টা খোলা সেক্টর: Mimbo Global Paper Mill, Mimbo Chinese Products আর Mimbo Global Media। বাকি সেক্টর পরে যোগ হবে।",contact:"WhatsApp করুন: 01620-362659 — " + WA,location:"সেক্টর ৭, উত্তরা, ঢাকা, বাংলাদেশ।",founder:"মাহবুবুল হাসান, CEO ও Chairman।",partner:"সব সেক্টরে পার্টনার স্বাগতম। WhatsApp 01620-362659-এ জানান কোন সেক্টরে আগ্রহী।",media:"Mimbo Global Media খোলা আছে — Facebook-এ Mimbo Islamic Media, YouTube-এ Gojol by Mahabubul।",paper:"Mimbo Global Paper Mill খোলা ও চালু আছে। কাগজের পণ্যের জন্য WhatsApp 01620-362659।",price:"দামের জন্য WhatsApp করুন: 01620-362659।",hello:"ওয়ালাইকুম আসসালাম! কীভাবে সাহায্য করতে পারি?",thanks:"স্বাগতম!",fallback:"সেক্টর, যোগাযোগ, ঠিকানা বা পার্টনারশিপ সম্পর্কে জিজ্ঞেস করুন — অথবা WhatsApp 01620-362659।"},
+ ar:{sectors:"لدينا ٣ قطاعات مفتوحة: مصنع ميمبو للورق، منتجات ميمبو الصينية، وميمبو جلوبال ميديا.",contact:"واتساب: 01620-362659 — " + WA,location:"القطاع ٧، أوتارا، دكا، بنغلاديش.",founder:"محبوب الحسن، الرئيس التنفيذي ورئيس مجلس الإدارة.",partner:"الشركاء مرحب بهم في كل قطاع. واتساب 01620-362659.",media:"ميمبو جلوبال ميديا مفتوح الآن.",paper:"مصنع ميمبو جلوبال للورق مفتوح ويعمل الآن. واتساب 01620-362659.",price:"للأسعار راسلونا على واتساب: 01620-362659.",hello:"وعليكم السلام! كيف أساعدك؟",thanks:"على الرحب والسعة!",fallback:"اسأل عن القطاعات أو التواصل أو الموقع أو الشراكة — أو واتساب 01620-362659."},
+ tr:{sectors:"3 açık sektörümüz var: Mimbo Global Kağıt Fabrikası, Mimbo Çin Ürünleri ve Mimbo Global Medya.",contact:"WhatsApp: 01620-362659 — " + WA,location:"Sector 7, Uttara, Dakka, Bangladeş.",founder:"Mahabubul Hasan, CEO ve Yönetim Kurulu Başkanı.",partner:"Her sektörde ortaklar memnuniyetle karşılanır. WhatsApp 01620-362659.",media:"Mimbo Global Medya şimdi açık.",paper:"Mimbo Global Kağıt Fabrikası açık ve çalışıyor. WhatsApp 01620-362659.",price:"Fiyatlar için WhatsApp: 01620-362659.",hello:"Aleykümselam! Nasıl yardımcı olabilirim?",thanks:"Rica ederiz!",fallback:"Sektörler, iletişim, konum veya ortaklık hakkında sorun — veya WhatsApp 01620-362659."},
+ ur:{sectors:"ہمارے 3 کھلے شعبے ہیں: ممبو گلوبل پیپر مل، ممبو چینی مصنوعات اور ممبو گلوبل میڈیا۔",contact:"واٹس ایپ: 01620-362659 — " + WA,location:"سیکٹر 7، اترا، ڈھاکہ، بنگلہ دیش۔",founder:"محبوب الحسن، سی ای او اور چیئرمین۔",partner:"ہر شعبے میں شراکت داروں کا خیرمقدم ہے۔ واٹس ایپ 01620-362659۔",media:"ممبو گلوبل میڈیا اب کھلا ہے۔",paper:"ممبو گلوبل پیپر مل کھلی اور چل رہی ہے۔ واٹس ایپ 01620-362659۔",price:"قیمتوں کے لیے واٹس ایپ کریں: 01620-362659۔",hello:"وعلیکم السلام! میں کیا مدد کر سکتا ہوں؟",thanks:"خوش آمدید!",fallback:"شعبوں، رابطے، مقام یا شراکت داری کے بارے میں پوچھیں — یا واٹس ایپ 01620-362659۔"}
+};
+
+var P={
+ en:{prodTitle:"Our Products",prodSub:"Order on WhatsApp: 01620-362659",p1badge:"MIMBO CHINESE PRODUCTS",p1name:"Precision Screwdriver Set",p1desc:"Multi-bit screwdriver set for mobile, laptop and electronics repair.",p1price:"<b style='color:#d4af37;font-size:20px'>৳650</b> &nbsp;|&nbsp; With cost: ৳700",p2badge:"MIMBO GLOBAL PAPER MILL",p2name:"MSS Notebook — Small Steps Every Day",p2desc:"MSS Notebook price list:<br>72 pages — <b>৳30</b> (MRP ৳35)<br>120 pages — <b>৳47</b> (MRP ৳55)<br>200 pages — <b>৳95</b> (MRP ৳120)",order:"Order on WhatsApp →",role:"CEO & CHAIRMAN"},
+ bn:{prodTitle:"আমাদের পণ্য",prodSub:"WhatsApp-এ অর্ডার করুন: 01620-362659",p1badge:"মিম্বো চাইনিজ পণ্য",p1name:"প্রিসিশন স্ক্রুড্রাইভার সেট",p1desc:"মোবাইল, ল্যাপটপ ও ইলেকট্রনিক্স মেরামতের জন্য মাল্টি-বিট স্ক্রুড্রাইভার সেট।",p1price:"<b style='color:#d4af37;font-size:20px'>৳৬৫০</b> &nbsp;|&nbsp; খরচসহ: ৳৭০০",p2badge:"মিম্বো গ্লোবাল পেপার মিল",p2name:"MSS খাতা — Small Steps Every Day",p2desc:"MSS খাতার দাম:<br>৭২ পেজ — <b>৳৩০</b> (MRP ৳৩৫)<br>১২০ পেজ — <b>৳৪৭</b> (MRP ৳৫৫)<br>২০০ পেজ — <b>৳৯৫</b> (MRP ৳১২০)",order:"WhatsApp-এ অর্ডার করুন →",role:"CEO ও CHAIRMAN"},
+ ar:{prodTitle:"منتجاتنا",prodSub:"اطلب عبر واتساب: 01620-362659",p1badge:"منتجات ميمبو الصينية",p1name:"طقم مفكات دقيق",p1desc:"طقم مفكات متعدد الرؤوس لإصلاح الجوال واللابتوب والإلكترونيات.",p1price:"<b style='color:#d4af37;font-size:20px'>৳650</b> &nbsp;|&nbsp; مع التكلفة: ৳700",p2badge:"مصنع ميمبو جلوبال للورق",p2name:"دفتر — خطوات صغيرة كل يوم",p2desc:"أسعار دفتر MSS:<br>72 صفحة — <b>৳30</b> (MRP ৳35)<br>120 صفحة — <b>৳47</b> (MRP ৳55)<br>200 صفحة — <b>৳95</b> (MRP ৳120)",order:"اطلب عبر واتساب ←",role:"الرئيس التنفيذي ورئيس مجلس الإدارة"},
+ tr:{prodTitle:"Ürünlerimiz",prodSub:"WhatsApp ile sipariş: 01620-362659",p1badge:"MIMBO ÇİN ÜRÜNLERİ",p1name:"Hassas Tornavida Seti",p1desc:"Telefon, laptop ve elektronik tamiri için çok uçlu tornavida seti.",p1price:"<b style='color:#d4af37;font-size:20px'>৳650</b> &nbsp;|&nbsp; Masrafla: ৳700",p2badge:"MIMBO GLOBAL KAĞIT FABRİKASI",p2name:"Defter — Her Gün Küçük Adımlar",p2desc:"MSS Defter fiyat listesi:<br>72 sayfa — <b>৳30</b> (MRP ৳35)<br>120 sayfa — <b>৳47</b> (MRP ৳55)<br>200 sayfa — <b>৳95</b> (MRP ৳120)",order:"WhatsApp ile sipariş →",role:"CEO ve Yönetim Kurulu Başkanı"},
+ ur:{prodTitle:"ہماری مصنوعات",prodSub:"واٹس ایپ پر آرڈر کریں: 01620-362659",p1badge:"ممبو چینی مصنوعات",p1name:"پریسیشن اسکریو ڈرائیور سیٹ",p1desc:"موبائل، لیپ ٹاپ اور الیکٹرانکس مرمت کے لیے ملٹی بٹ اسکریو ڈرائیور سیٹ۔",p1price:"<b style='color:#d4af37;font-size:20px'>৳650</b> &nbsp;|&nbsp; خرچ سمیت: ৳700",p2badge:"ممبو گلوبل پیپر مل",p2name:"کاپی — ہر دن چھوٹے قدم",p2desc:"MSS کاپی قیمت:<br>72 صفحات — <b>৳30</b> (MRP ৳35)<br>120 صفحات — <b>৳47</b> (MRP ৳55)<br>200 صفحات — <b>৳95</b> (MRP ৳120)",order:"واٹس ایپ پر آرڈر کریں ←",role:"سی ای او اور چیئرمین"}
+};
+function applyProducts(l){
+  var p=P[l]; if(!p) return;
+  setText("prodTitle",p.prodTitle); setText("prodSub",p.prodSub);
+  setText("p1badge",p.p1badge); setText("p1name",p.p1name); setText("p1desc",p.p1desc); setText("p1price",p.p1price);
+  setText("p2badge",p.p2badge); setText("p2name",p.p2name); setText("p2desc",p.p2desc);
+  setText("founderRole",p.role);
+  var o=document.querySelectorAll(".orderTxt");
+  for(var i=0;i<o.length;i++) o[i].textContent=p.order;
+}
+var lang = "en";
+try { lang = localStorage.getItem("mimboLang") || "en"; } catch(e) {}
+if (!T[lang]) lang = "en";
+function setText(id, txt){ var el=document.getElementById(id); if(el) el.innerHTML=txt; }
+function setLang(l){
+  if(!T[l]) l="en";
+  lang=l;
+  try{ localStorage.setItem("mimboLang",l); }catch(e){}
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==="ar"||l==="ur")?"rtl":"ltr";
+  setText("heroTitle",T[l].heroTitle); setText("heroText",T[l].heroText);
+  setText("exploreBtn",T[l].explore); setText("sectorsTitle",T[l].sectorsTitle);
+  setText("sectorsSub",T[l].sectorsSub); setText("founderTitle",T[l].founderTitle);
+  setText("founderSub",T[l].founderSub); setText("founderText",T[l].founderText);
+  setText("aboutTitle",T[l].aboutTitle); setText("aboutText",T[l].aboutText);
+  setText("chatBtnText",T[l].chatBtn); setText("sendBtn",T[l].send);
+  document.getElementById("chatInput").placeholder=T[l].ph;
+  var btns=document.querySelectorAll(".langs button");
+  for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
+  var b=document.getElementById("b-"+l); if(b) b.classList.add("on");
+  renderCards(); renderQuick(); applyProducts(l);
+}
+function renderCards(){
+  var html="";
+  for(var i=0;i<sectors.length;i++){
+    var s=sectors[i];
+    html+='<div class="card">'+(s.img?'<img src="'+s.img+'" alt="" style="width:110px;height:110px;object-fit:cover;border-radius:50%;margin-bottom:14px">':'<div class="icon">'+s.icon+'</div>')
+      +'<span class="num">0'+(i+1)+'</span>'
+      +'<span class="badge'+(s.live?' live':'')+'">'+(s.live?T[lang].active:T[lang].coming)+'</span>'
+      +'<h3>'+s.t[lang]+'</h3><p>'+s.d[lang]+'</p>';
+    if(s.fb) html+='<a href="'+s.fb+'" target="_blank">'+T[lang].fb+'</a><br>';
+    if(s.yt) html+='<a href="'+s.yt+'" target="_blank">'+T[lang].yt+'</a><br>';
+    html+='<a href="'+WA+'?text='+encodeURIComponent("I want to work with Mimbo Global in "+s.t.en)+'" target="_blank">'+T[lang].work+'</a></div>';
+  }
+  document.getElementById("cards").innerHTML=html;
+}
+function renderQuick(){
+  var html="";
+  for(var i=0;i<T[lang].q.length;i++){
+    html+='<button onclick="askQuick('+i+')">'+T[lang].q[i]+'</button>';
+  }
+  document.getElementById("quick").innerHTML=html;
+}
+function askQuick(i){ ask(T[lang].q[i]); }
+var greeted=false;
+function toggleChat(){
+  var box=document.getElementById("chatBox");
+  var open=box.style.display==="flex";
+  box.style.display=open?"none":"flex";
+  if(!open&&!greeted){ addMsg(T[lang].hello,"bot"); greeted=true; }
+}
+function addMsg(text,who){
+  var d=document.createElement("div"); d.className="msg "+who; d.textContent=text;
+  var m=document.getElementById("chatMsgs"); m.appendChild(d); m.scrollTop=m.scrollHeight;
+}
+function has(q,words){ for(var i=0;i<words.length;i++){ if(q.indexOf(words[i])>-1) return true; } return false; }
+function answer(q){
+  q=q.toLowerCase();
+  if(has(q,["paper","পেপার","কাগজ","ورق","kağıt","کاغذ"])) return A[lang].paper;
+  if(has(q,["sector","সেক্টর","قطاع","sektör","شعب","business","ব্যবসা","কী কী"])) return A[lang].sectors;
+  if(has(q,["contact","যোগাযোগ","whatsapp","phone","number","নম্বর","تواصل","iletişim","رابطہ"])) return A[lang].contact;
+  if(has(q,["where","location","address","ঠিকানা","কোথায়","موقع","nerede","کہاں"])) return A[lang].location;
+  if(has(q,["founder","owner","ceo","chairman","প্রতিষ্ঠাতা","مؤسس","kurucu","بانی"])) return A[lang].founder;
+  if(has(q,["partner","পার্টনার","work with","কাজ","شريك","ortak","شراکت"])) return A[lang].partner;
+  if(has(q,["media","মিডিয়া","islamic","youtube","gojol","গজল","facebook","إعلام","medya","میڈیا"])) return A[lang].media;
+  if(has(q,["price","দাম","cost","কত","سعر","fiyat","قیمت","order","অর্ডার"])) return A[lang].price;
+  if(has(q,["salam","সালাম","hello","hi","السلام","selam"])) return A[lang].hello;
+  if(has(q,["thank","ধন্যবাদ","شكرا","teşekkür","شکریہ"])) return A[lang].thanks;
+  return A[lang].fallback;
+}
+function ask(q){ addMsg(q,"me"); setTimeout(function(){ addMsg(answer(q),"bot"); },450); }
+function sendMsg(e){
+  e.preventDefault();
+  var inp=document.getElementById("chatInput");
+  if(!inp.value.trim()) return;
+  ask(inp.value.trim()); inp.value="";
+}
+setLang(lang);
+
+function placeOrder(e){e.preventDefault();
+ var p=document.getElementById('oProduct').value,q=document.getElementById('oQty').value,
+ n=document.getElementById('oName').value,ph=document.getElementById('oPhone').value,
+ a=document.getElementById('oAddr').value;
+ var msg='নতুন অর্ডার — Mimbo Global Limited\nপণ্য: '+p+'\nপরিমাণ: '+q+'\nনাম: '+n+'\nমোবাইল: '+ph+'\nঠিকানা: '+a;
+ window.open('https://wa.me/8801620362659?text='+encodeURIComponent(msg),'_blank');}
+</script>
+</body>
+</html>
