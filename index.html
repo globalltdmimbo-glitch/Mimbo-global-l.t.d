@@ -7,143 +7,94 @@
 <link rel="icon" href="logo.png.jpeg">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:'Inter',sans-serif; background:#0a0a0a; color:#f5f0e6; }
-  a { text-decoration:none; }
-  nav { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;
-    padding:14px 5%; background:rgba(10,10,10,.96); border-bottom:1px solid #2a2416;
-    position:sticky; top:0; z-index:20; }
-  .brand { display:flex; align-items:center; gap:12px; }
-  .brand img { width:46px; height:46px; border-radius:50%; object-fit:cover; }
-  .brand span { font-family:'Playfair Display',serif; font-size:21px; font-weight:800; letter-spacing:1px; }
-  .brand b { color:#d4af37; }
-  .langs button { background:#1a1710; color:#f5f0e6; border:1px solid #d4af37; border-radius:20px;
-    padding:6px 13px; margin:2px; cursor:pointer; font-weight:700; font-size:13px; }
-  .langs button:hover, .langs button.on { background:#d4af37; color:#111; }
-  .hero { text-align:center; padding:85px 20px 95px;
-    background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.86)), url("hero.jpg.jpeg");
-    background-size:cover; background-position:center; }
-  .hero-logo { width:165px; height:165px; border-radius:50%; object-fit:cover; margin-bottom:22px; border:2px solid #d4af37; }
-  .hero .small { color:#d4af37; letter-spacing:4px; font-size:13px; font-weight:800; }
-  .hero h1 { font-family:'Playfair Display',serif; font-size:52px; line-height:1.18; margin:16px 0; }
-  .hero h1 span { color:#d4af37; }
-  .hero p { max-width:640px; margin:0 auto 30px; color:#ddd6c4; font-size:17px; line-height:1.65; }
-  .btn { display:inline-block; background:#d4af37; color:#111; font-weight:800; padding:14px 34px; border-radius:40px; }
-  section { padding:75px 5%; }
-  section h2 { font-family:'Playfair Display',serif; font-size:39px; text-align:center; }
-  .sub { text-align:center; color:#bdb49c; margin:12px 0 42px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:22px; max-width:1200px; margin:0 auto; }
-  .card { background:#14120c; border:1px solid #2a2416; border-radius:16px; padding:27px; }
-  .card:hover { border-color:#d4af37; }
-  .num { color:#d4af37; font-weight:800; margin-right:10px; }
-  .badge { color:#d4af37; border:1px solid #d4af37; border-radius:20px; font-size:10px; font-weight:800; letter-spacing:1px; padding:3px 10px; }
-  .badge.live { background:#d4af37; color:#111; }
-  .card h3 { font-family:'Playfair Display',serif; font-size:22px; margin:15px 0 10px; }
-  .card p { color:#c9c0a8; line-height:1.6; font-size:15px; margin-bottom:16px; }
-  .card a { color:#d4af37; font-weight:800; font-size:14px; display:inline-block; margin-top:8px; }
-  .founder { text-align:center; background:#0f0e0a; }
-  .founder img { width:200px; height:200px; border-radius:50%; object-fit:cover; border:3px solid #d4af37; margin:8px 0 20px; }
-  .founder h3 { font-family:'Playfair Display',serif; font-size:32px; }
-  .founder .title { color:#d4af37; letter-spacing:3px; font-weight:800; font-size:13px; margin:8px 0 17px; }
-  .founder p, .about p { max-width:720px; margin:0 auto; color:#c9c0a8; line-height:1.75; }
-  .about p { text-align:center; margin-top:20px; }
-  footer { text-align:center; padding:55px 20px; border-top:1px solid #2a2416; background:#080808; }
-  footer img { width:88px; height:88px; border-radius:50%; object-fit:cover; margin-bottom:15px; }
-  footer p { color:#bdb49c; line-height:1.9; }
-  footer a { color:#d4af37; font-weight:800; }
-  /* Chatbot */
-  #chatBtn { position:fixed; bottom:22px; right:22px; z-index:50; background:#d4af37; color:#111;
-    border:none; border-radius:50px; padding:15px 22px; font-weight:800; font-size:15px; cursor:pointer;
-    box-shadow:0 6px 24px rgba(0,0,0,.55); }
-  #chatBox { position:fixed; bottom:88px; right:22px; z-index:50; width:340px; max-width:92vw; height:470px;
-    background:#14120c; border:1px solid #d4af37; border-radius:18px; display:none; flex-direction:column; overflow:hidden; }
-  #chatHead { background:#d4af37; color:#111; font-weight:800; padding:14px 16px; display:flex; justify-content:space-between; }
-  #chatHead span { cursor:pointer; }
-  #chatMsgs { flex:1; overflow-y:auto; padding:14px; }
-  .msg { max-width:85%; padding:10px 13px; border-radius:14px; margin-bottom:10px; font-size:14px; line-height:1.55; white-space:pre-line; }
-  .bot { background:#262216; color:#f5f0e6; }
-  .me { background:#d4af37; color:#111; margin-left:auto; }
-  .quick { padding:0 12px 8px; }
-  .quick button { background:#1a1710; color:#d4af37; border:1px solid #d4af37; border-radius:16px;
-    padding:5px 11px; margin:2px; cursor:pointer; font-size:12px; font-weight:700; }
-  #chatForm { display:flex; border-top:1px solid #2a2416; }
-  #chatInput { flex:1; background:#0d0c09; color:#fff; border:none; padding:14px; outline:none; font-size:14px; }
-  #chatForm button { background:#d4af37; color:#111; border:none; padding:0 20px; font-weight:800; cursor:pointer; }
-  @media (max-width:700px){ .hero h1{font-size:35px;} section h2{font-size:29px;} }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:#0a0a0a;color:#f5f0e6}
+a{text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 5%;background:#0a0a0a;border-bottom:1px solid #2a2416;position:sticky;top:0;z-index:20}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.brand span{font-family:"Playfair Display",serif;font-size:21px;font-weight:800}
+.brand b{color:#d4af37}
+.langs button{background:#1a1710;color:#f5f0e6;border:1px solid #d4af37;border-radius:20px;padding:7px 14px;margin:2px;cursor:pointer;font-weight:700}
+.langs button.on{background:#d4af37;color:#111}
+.hero{text-align:center;padding:80px 20px 90px;background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.86)),url("hero.jpg.jpeg");background-size:cover;background-position:center}
+.hero-logo{width:165px;height:165px;border-radius:50%;object-fit:cover;border:2px solid #d4af37;margin-bottom:22px}
+.small{color:#d4af37;letter-spacing:4px;font-size:13px;font-weight:800}
+.hero h1{font-family:"Playfair Display",serif;font-size:50px;line-height:1.2;margin:16px 0}
+.hero h1 span{color:#d4af37}
+.hero p{max-width:640px;margin:0 auto 30px;color:#ddd6c4;font-size:17px;line-height:1.65}
+.btn{display:inline-block;background:#d4af37;color:#111;font-weight:800;padding:14px 34px;border-radius:40px}
+section{padding:70px 5%}
+section h2{font-family:"Playfair Display",serif;font-size:38px;text-align:center}
+.sub{text-align:center;color:#bdb49c;margin:12px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1200px;margin:0 auto}
+.card{background:#14120c;border:1px solid #2a2416;border-radius:16px;padding:26px}
+.card:hover{border-color:#d4af37}
+.icon{font-size:34px;margin-bottom:12px}
+.num{color:#d4af37;font-weight:800;margin-right:10px}
+.badge{color:#d4af37;border:1px solid #d4af37;border-radius:20px;font-size:10px;font-weight:800;letter-spacing:1px;padding:3px 10px}
+.badge.live{background:#1f9d55;border-color:#1f9d55;color:#fff}
+.card h3{font-family:"Playfair Display",serif;font-size:22px;margin:14px 0 10px}
+.card p{color:#c9c0a8;line-height:1.6;font-size:15px;margin-bottom:14px}
+.card a{color:#d4af37;font-weight:800;font-size:14px;display:inline-block;margin-top:7px}
+.founder{text-align:center;background:#0f0e0a}
+.founder img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:3px solid #d4af37;margin:8px 0 20px}
+.founder h3{font-family:"Playfair Display",serif;font-size:32px}
+.title{color:#d4af37;letter-spacing:3px;font-weight:800;font-size:13px;margin:8px 0 17px}
+.founder p,.about p{max-width:720px;margin:0 auto;color:#c9c0a8;line-height:1.75}
+.about p{text-align:center;margin-top:20px}
+footer{text-align:center;padding:55px 20px;border-top:1px solid #2a2416;background:#080808}
+footer img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin-bottom:15px}
+footer p{color:#bdb49c;line-height:1.9}
+footer a{color:#d4af37;font-weight:800}
+#chatBtn{position:fixed;bottom:22px;right:22px;z-index:50;background:#d4af37;color:#111;border:none;border-radius:50px;padding:15px 22px;font-weight:800;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.55)}
+#chatBox{position:fixed;bottom:88px;right:22px;z-index:50;width:340px;max-width:92vw;height:470px;background:#14120c;border:1px solid #d4af37;border-radius:18px;display:none;flex-direction:column;overflow:hidden}
+#chatHead{background:#d4af37;color:#111;font-weight:800;padding:14px 16px;display:flex;justify-content:space-between}
+#chatHead span{cursor:pointer}
+#chatMsgs{flex:1;overflow-y:auto;padding:14px}
+.msg{max-width:85%;padding:10px 13px;border-radius:14px;margin-bottom:10px;font-size:14px;line-height:1.55;white-space:pre-line}
+.bot{background:#262216}.me{background:#d4af37;color:#111;margin-left:auto}
+.quick{padding:0 12px 8px}
+.quick button{background:#1a1710;color:#d4af37;border:1px solid #d4af37;border-radius:16px;padding:5px 11px;margin:2px;cursor:pointer;font-size:12px;font-weight:700}
+#chatForm{display:flex;border-top:1px solid #2a2416}
+#chatInput{flex:1;background:#0d0c09;color:#fff;border:none;padding:14px;outline:none}
+#chatForm button{background:#d4af37;color:#111;border:none;padding:0 20px;font-weight:800;cursor:pointer}
+@media(max-width:700px){.hero h1{font-size:34px}section h2{font-size:29px}}
 </style>
 </head>
 <body>
-
 <nav>
-  <div class="brand">
-    <img src="logo.png.jpeg" alt="Mimbo Global Limited">
-    <span>MIMBO <b>GLOBAL</b></span>
-  </div>
+  <div class="brand"><img src="logo.png.jpeg" alt="Mimbo Global"><span>MIMBO <b>GLOBAL</b></span></div>
   <div class="langs">
-    <button onclick="setLang('en')" id="b-en">English</button>
-    <button onclick="setLang('bn')" id="b-bn">বাংলা</button>
-    <button onclick="setLang('ar')" id="b-ar">العربية</button>
-    <button onclick="setLang('tr')" id="b-tr">Türkçe</button>
-    <button onclick="setLang('ur')" id="b-ur">اردو</button>
+    <button id="b-en" onclick="setLang('en')">English</button>
+    <button id="b-bn" onclick="setLang('bn')">বাংলা</button>
+    <button id="b-ar" onclick="setLang('ar')">العربية</button>
+    <button id="b-tr" onclick="setLang('tr')">Türkçe</button>
+    <button id="b-ur" onclick="setLang('ur')">اردو</button>
   </div>
 </nav>
 
 <header class="hero">
   <img class="hero-logo" src="logo.png.jpeg" alt="Mimbo Global Limited">
   <div class="small">MIMBO GLOBAL LIMITED</div>
-  <h1 data-k="heroTitle"></h1>
-  <p data-k="heroText"></p>
-  <a class="btn" href="#sectors" data-k="explore"></a>
+  <h1 id="heroTitle">Building Global Business,<br><span>With Trust</span></h1>
+  <p id="heroText">From Dhaka to the world — we connect people, products and opportunities across borders.</p>
+  <a class="btn" href="#sectors" id="exploreBtn">Explore Our Sectors</a>
 </header>
 
 <section id="sectors">
-  <h2 data-k="sectorsTitle"></h2>
-  <p class="sub" data-k="sectorsSub"></p>
+  <h2 id="sectorsTitle">Our Sectors</h2>
+  <p class="sub" id="sectorsSub">Our three open sectors — more will be added later.</p>
   <div class="grid" id="cards"></div>
 </section>
 
-<section class="founder">
-  <h2 data-k="founderTitle"></h2>
-  <p class="sub" data-k="founderSub"></p>
-  <img src="Screenshot%202026-09-02%20171546.png" alt="Mahabubul Hasan">
-  <h3>Mahabubul Hasan</h3>
-  <div class="title">CEO &amp; CHAIRMAN</div>
-  <p data-k="founderText"></p>
-</section>
 
-<section class="about">
-  <h2 data-k="aboutTitle"></h2>
-  <p data-k="aboutText"></p>
-</section>
-
-<footer>
-  <img src="logo.png.jpeg" alt="Mimbo Global Limited">
-  <p><b>MIMBO GLOBAL LIMITED</b><br>
-  Sector 7, Uttara, Dhaka, Bangladesh<br>
-  WhatsApp: <a href="https://wa.me/8801620362659" target="_blank">01620-362659</a><br>
-  <a href="https://www.facebook.com/share/1NaZQNA4Aq/" target="_blank">Facebook</a> |
-  <a href="https://youtube.com/@gojolbymahabubul" target="_blank">YouTube</a></p>
-</footer>
-
-<button id="chatBtn" onclick="toggleChat()">💬 <span data-k="chatBtn"></span></button>
-<div id="chatBox">
-  <div id="chatHead"><div>Mimbo Assistant</div><span onclick="toggleChat()">✕</span></div>
-  <div id="chatMsgs"></div>
-  <div class="quick" id="quick"></div>
-  <form id="chatForm" onsubmit="sendMsg(event)">
-    <input id="chatInput" autocomplete="off">
-    <button type="submit" data-k="send"></button>
-  </form>
-</div>
-
-<script>
-const WA = "https://wa.me/8801620362659";
-const sectors = [
- {live:false, fb:"", t:{en:"Hajj & Umrah Services",bn:"হজ ও উমরাহ সেবা",ar:"خدمات الحج والعمرة",tr:"Hac ve Umre Hizmetleri",ur:"حج و عمرہ خدمات"},
-  d:{en:"Trusted Hajj and Umrah packages with care and complete support for pilgrims.",bn:"যত্ন ও সম্পূর্ণ সহযোগিতাসহ বিশ্বস্ত হজ ও উমরাহ প্যাকেজ।",ar:"باقات حج وعمرة موثوقة مع رعاية ودعم كامل للحجاج.",tr:"Hacılara özen ve tam destekle güvenilir Hac ve Umre paketleri.",ur:"حجاج کے لیے مکمل تعاون کے ساتھ قابل اعتماد حج و عمرہ پیکجز۔"}},
- {live:false, fb:"https://www.facebook.com/share/1FnmyUs5cS/", t:{en:"Interior Design",bn:"ইন্টেরিয়র ডিজাইন",ar:"التصميم الداخلي",tr:"İç Mimari Tasarım",ur:"انٹیریئر ڈیزائن"},
-  d:{en:"Elegant interior solutions for homes, offices and commercial spaces.",bn:"বাসা, অফিস ও বাণিজ্যিক জায়গার জন্য সুন্দর ইন্টেরিয়র সমাধান।",ar:"حلول داخلية أنيقة للمنازل والمكاتب والمساحات التجارية.",tr:"Evler, ofisler ve ticari alanlar için zarif iç mekan çözümleri.",ur:"گھروں، دفاتر اور تجارتی جگہوں کے لیے خوبصورت انٹیریئر حل۔"}},
- {live:false, fb:"", t:{en:"International Dropshipping",bn:"আন্তর্জাতিক ড্রপশিপিং",ar:"الدروبشيبينغ الدولي",tr:"Uluslararası Dropshipping",ur:"بین الاقوامی ڈراپ شپنگ"},
-  d:{en:"Global e-commerce connecting quality products with customers worldwide.",bn:"বিশ্বজুড়ে ক্রেতাদের কাছে মানসম্মত পণ্য পৌঁছে দেওয়া গ্লোবাল ই-কমার্স।",ar:"تجارة إلكترونية عالمية تصل المنتجات الجيدة بالعملاء حول العالم.",tr:"Kaliteli ürünleri dünya çapında müşterilerle buluşturan küresel e-ticaret.",ur:"دنیا بھر کے صارفین تک معیاری مصنوعات پہنچانے والی عالمی ای کامرس۔"}},
- {live:false, fb:"", t:{en:"Gold Brokerage — Dubai",bn:"সোনার ব্রোকারেজ — দুবাই",ar:"وساطة الذهب — دبي",tr:"Altın Komisyonculuğu — Dubai",ur:"سونے کی بروکریج — دبئی"},
-  d:{en:"We connect trusted African gold sellers with buyers in Dubai, as a reliable broker.",bn:"আমরা বিশ্বস্ত আফ্রিকান সোনা বিক্রেতাদের দুবাইয়ের ক্রেতাদের সঙ্গে যুক্ত করি।",ar:"نربط بائعي الذهب الأفارقة الموثوقين بالمشترين في دبي كوسيط موثوق.",tr:"Güvenilir Afrikalı altın satıcılarını Dubai'deki alıcılarla buluşturuyoruz.",ur:"ہم قابل
+<section id="products">
+  <h2 id="prodTitle">Our Products</h2>
+  <p class="sub" id="prodSub">Order on WhatsApp: 01620-362659</p>
+  <div class="grid">
+    <div class="card">
+      <img src="WhatsApp%20Image%202026-12-20%20at%2010.37.04%20PM.jpeg" alt="Precision Screwdriver Set" style="width:100%;border-radius:12px;margin-bottom:14px" onerror="this.style.display='none'">
+      <span class="badge live" id="p1badge">MIMBO CHINESE PRODUCTS</span>
+      <h3 id="p1name">Precision Screwdriver Set</h3>
+      <p id="p1desc">Multi-bit screwdriver set for mobile, laptop and electronics repair.</p>
